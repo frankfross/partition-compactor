@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "partition-compactor"
+version = "0.1.0"
+description = "Merge small files inside each partition of a CSV/JSONL dataset, with before/after statistics"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+partition-compactor = "partition_compactor.cli:main"
+
+[tool.setuptools]
+packages = ["partition_compactor"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
